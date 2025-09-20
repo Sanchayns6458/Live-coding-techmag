@@ -1,0 +1,37 @@
+.header-banner-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.header-banner-section .header-logo {
+    align-self: center;
+}
+.header-banner-section .header-banner {
+    text-align: end;
+}
+
+.header-banner-section .header-banner img {
+    width: 75%;
+}
+
+.header-navbar-section {
+    background-color: #0388D1;
+    padding: 25px 0;
+}
+
+.header-navbar-section .header-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-menu-all{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    color: white;
+}
+.header-search a{
+    color: white;
+}
